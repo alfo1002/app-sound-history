@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "ReadHistory",
+    "slug": "readhistory",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "readhistory",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.readhistory.player",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "audio"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.readhistory.player",
+      "permissions": []
+    },
+    "plugins": [
+      "expo-document-picker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "7db892d5-27d7-47e1-af1f-242b52b1a90e"
+      }
+    }
+  }
+}
